@@ -21,7 +21,6 @@ export default function Home() {
 
       {/* HERO SECTION */}
       <section className="min-h-screen snap-start flex items-center justify-center text-center px-6 sm:px-10 pt-28 md:pt-32">
-
         <div className="max-w-5xl space-y-6 md:space-y-10">
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light leading-tight">
             Crafting Elegant Spaces <br /> with Precision
@@ -38,7 +37,6 @@ export default function Home() {
       {/* ABOUT SECTION */}
       <section className="min-h-screen snap-start flex items-center px-6 sm:px-12 md:px-24 border-t border-[#e8dcc6] py-16">
         <div className="max-w-6xl w-full space-y-12">
-
           <div className="space-y-6 max-w-3xl">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-light">
               About Us
@@ -46,15 +44,13 @@ export default function Home() {
 
             <p className="text-base sm:text-lg leading-loose text-gray-800">
               Scons9 Interiors is a trusted name in construction and
-              interior solutions. We have successfully completed
-              Shivashakthi Towers, Lilly's Apartments, and multiple
-              individual residential projects.
+              interior solutions delivering elegant and precise work
+              across residential and commercial projects.
             </p>
 
             <p className="text-base sm:text-lg leading-loose text-gray-700">
-              We also undertake customized individual projects tailored
-              to client needs, ensuring quality, elegance, and precision
-              in every detail.
+              We undertake customized projects tailored to client needs,
+              ensuring quality, elegance, and attention to detail in every space.
             </p>
           </div>
 
@@ -80,13 +76,11 @@ export default function Home() {
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
       {/* SERVICES SECTION */}
       <section className="snap-start py-20 sm:py-24 md:py-32 px-6 sm:px-12 md:px-24 border-t border-[#e8dcc6] space-y-20 md:space-y-32">
-
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-light">
           What We Do
         </h2>
@@ -120,67 +114,163 @@ export default function Home() {
           description="Exterior glass works enhancing modern architectural appeal."
           images={["glasswork1.jpg","glasswork2.jpg","glasswork3.jpg"]}
         />
-
       </section>
 
-      {/* PROJECTS SECTION */}
-      <section className="min-h-screen snap-start flex items-center px-6 sm:px-12 md:px-24 border-t border-[#e8dcc6] py-20">
-        <div className="max-w-4xl space-y-10">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-light">
-            Our Projects
-          </h2>
+                {/* PROJECTS SECTION WITH IMAGES */}
+      <section className="snap-start py-20 sm:py-24 md:py-32 px-6 sm:px-12 md:px-24 border-t border-[#e8dcc6] space-y-16">
+        
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-light">
+          Our Successfully Completed Projects
+        </h2>
 
-          <div className="space-y-6 text-base sm:text-lg md:text-xl text-gray-800 leading-loose">
-            <p>Shivashakthi Towers</p>
-            <p>Lilly's Apartments</p>
-            <p>Individual Residential Projects</p>
+        <div className="grid md:grid-cols-2 gap-12">
+
+          {/* Rohan Upavan */}
+          <div className="space-y-6">
+            <div className="relative w-full h-[250px] sm:h-[320px] md:h-[350px] rounded-xl overflow-hidden shadow-xl">
+              <Image
+                src="/images/projects/rohan.jpg"
+                alt="Rohan Upavan Bengaluru"
+                fill
+                className="object-cover hover:scale-105 transition duration-700"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl sm:text-2xl font-medium">
+                Rohan Upavan
+              </h3>
+              <p className="text-gray-700">Bengaluru</p>
+            </div>
           </div>
+
+          {/* Bosch */}
+          <div className="space-y-6">
+            <div className="relative w-full h-[250px] sm:h-[320px] md:h-[350px] rounded-xl overflow-hidden shadow-xl">
+              <Image
+                src="/images/projects/bosch.jpg"
+                alt="Bosch Adugudi Bengaluru"
+                fill
+                className="object-cover hover:scale-105 transition duration-700"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl sm:text-2xl font-medium">
+                Bosch
+              </h3>
+              <p className="text-gray-700">Adugudi, Bengaluru</p>
+            </div>
+          </div>
+
+          {/* NPCI */}
+          <div className="space-y-6">
+            <div className="relative w-full h-[250px] sm:h-[320px] md:h-[350px] rounded-xl overflow-hidden shadow-xl">
+              <Image
+                src="/images/projects/npci.jpg"
+                alt="NPCI Hyderabad"
+                fill
+                className="object-cover hover:scale-105 transition duration-700"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl sm:text-2xl font-medium">
+                NPCI
+              </h3>
+              <p className="text-gray-700">Hyderabad</p>
+            </div>
+          </div>
+
+          {/* Lansum Eldorado */}
+          <div className="space-y-6">
+            <div className="relative w-full h-[250px] sm:h-[320px] md:h-[350px] rounded-xl overflow-hidden shadow-xl">
+              <Image
+                src="/images/projects/LansumEldorado.jpg"
+                alt="Lansum Eldorado Hyderabad"
+                fill
+                className="object-cover hover:scale-105 transition duration-700"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl sm:text-2xl font-medium">
+                Lansum Eldorado
+              </h3>
+              <p className="text-gray-700">Hyderabad</p>
+            </div>
+          </div>
+
+          {/* Jyoti Pinnacle */}
+          <div className="space-y-6 md:col-span-2">
+            <div className="relative w-full h-[250px] sm:h-[320px] md:h-[400px] rounded-xl overflow-hidden shadow-xl">
+              <Image
+                src="/images/projects/JyotiPinnacle.jpg"
+                alt="Jyoti Pinnacle Hyderabad"
+                fill
+                className="object-cover hover:scale-105 transition duration-700"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl sm:text-2xl font-medium">
+                Jyoti Pinnacle
+              </h3>
+              <p className="text-gray-700">Hyderabad</p>
+            </div>
+          </div>
+
         </div>
       </section>
-
       {/* CONTACT SECTION */}
-      <section className="min-h-screen snap-start flex items-center px-6 sm:px-12 md:px-24 border-t border-[#e8dcc6] py-20">
-        <div className="max-w-3xl space-y-10">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-light">
-            Contact Us
-          </h2>
+<section className="min-h-screen snap-start flex items-center px-6 sm:px-12 md:px-24 border-t border-[#e8dcc6] py-20">
+  <div className="max-w-3xl space-y-10">
+    <h2 className="text-2xl sm:text-3xl md:text-4xl font-light">
+      Contact Us
+    </h2>
 
-          <p className="text-base sm:text-lg leading-relaxed text-gray-800">
-            Ready to transform your space? Let’s build something timeless together.
-          </p>
+    <p className="text-base sm:text-lg leading-relaxed text-gray-800">
+      Ready to transform your space? Let’s build something timeless together.
+    </p>
 
-          <div className="space-y-5 text-base sm:text-lg">
+    <div className="space-y-5 text-base sm:text-lg">
 
-            <a
-              href="https://wa.me/91XXXXXXXXXX"
-              target="_blank"
-              className="block hover:underline"
-            >
-              📱 WhatsApp: +91 XXXXXXXXXX
-            </a>
+      {/* WhatsApp */}
+      <a
+        href="https://wa.me/918106444207"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block hover:underline"
+      >
+        📱 WhatsApp: +91 81064 44207
+      </a>
 
-            <a
-              href="https://instagram.com/yourusername"
-              target="_blank"
-              className="block hover:underline"
-            >
-              📸 Instagram: @yourusername
-            </a>
+      {/* Instagram */}
+      <a
+        href="https://www.instagram.com/scons9interiors"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block hover:underline"
+      >
+        📸 Instagram: @scons9interiors
+      </a>
 
-            <a
-              href="mailto:yourmail@gmail.com"
-              className="block hover:underline"
-            >
-              ✉ Email: yourmail@gmail.com
-            </a>
+      {/* Optional Email (you can replace if needed) */}
+      <a
+  href="mailto:scons9interiors@gmail.com"
+  className="block hover:underline"
+>
+  ✉ Email: scons9interiors@gmail.com
+</a>
 
-          </div>
+    </div>
 
-          <button className="mt-6 px-8 py-3 sm:px-10 sm:py-4 border border-black hover:bg-black hover:text-white transition duration-300">
-            Get a Quote
-          </button>
-        </div>
-      </section>
+    <a
+      href="https://wa.me/918106444207"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <button className="mt-6 px-8 py-3 sm:px-10 sm:py-4 border border-black hover:bg-black hover:text-white transition duration-300">
+        Get a Quote
+      </button>
+    </a>
+  </div>
+</section>
 
     </main>
   )
